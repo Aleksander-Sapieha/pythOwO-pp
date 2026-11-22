@@ -32,7 +32,7 @@ python pythowo.py test.pyowo
 Or run in an interactive shell:
 ```sh
 python shwell.py
-(｡･ω･｡)ﾉ♡> rwun("test.pyowo")
+(｡･ω･｡)ﾉ♡> rwun("test.pyowopp")
 ```
 
 <h4 align="left">Ouwutpuwut</h4>
@@ -45,7 +45,7 @@ Hewwo Wowrld
 
 <h3 align="center">General</h3>
 
-<p align="center"><code>python shwell.py</code> opens the pythOwO shell. Running <code>rwun("test.pyowo")</code> from the shell execuwutes code from the file <code>test.pyowo</code>.</p>
+<p align="center"><code>python shwell.py</code> opens the pythOwO++ shell. Running <code>rwun("test.pyowopp")</code> from the shell execuwutes code from the file <code>test.pyowopp</code>.</p>
 
 
 <h3 align="center">Variables</h3>
