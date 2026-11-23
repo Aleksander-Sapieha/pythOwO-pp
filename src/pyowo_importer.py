@@ -11,7 +11,7 @@ import sys
 import os
 import types
 
-import pythowopp
+import src.pythowopp as pythowopp
 
 
 class PyowoLoader(importlib.abc.Loader):

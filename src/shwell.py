@@ -1,6 +1,6 @@
 # !/usr/bin/python3
 import os
-import pythowopp
+import src.pythowopp as pythowopp
 
 while True:
     text = input("(｡･ω･｡)ﾉ♡ > ")

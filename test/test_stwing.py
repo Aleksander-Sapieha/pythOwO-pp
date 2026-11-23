@@ -1,6 +1,6 @@
 import unittest
 
-import pythowopp
+import src.pythowopp as pythowopp
 
 
 class TestStringOperators(unittest.TestCase):
