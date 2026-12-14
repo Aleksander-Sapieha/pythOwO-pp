@@ -1,5 +1,5 @@
 from src.errors.error import *
-import src.stwings_with_awwows as stwing_with_awwows
+from src.stwings_with_awwows import *
 
 class RTError(Error):
     def __init__(self, pos_start, pos_end, details, context):
